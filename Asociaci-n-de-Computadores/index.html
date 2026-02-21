@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Asociación de Computadores</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- Overlay móvil -->
+<div id="mobile-overlay" class="mobile-overlay"></div>
+
+<!-- ── SIDEBAR ───────────────────────────────────── -->
+<aside id="sidebar">
+    <div class="sidebar-scrollbox">
+        <a class="sidebar-logo" href="index.html">
+            <span class="sidebar-logo-icon">💻</span>
+            <span class="sidebar-logo-text">
+                Asociación de Computadores
+                <span>Ingeniería en Computadores</span>
+            </span>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active"><span class="nav-num">1.</span> Inicio</a></li>
+                <li><a href="contribuir.html"><span class="nav-num">2.</span> Contribuir</a></li>
+                <li><a href="herramienta-plan.html"><span class="nav-num">3.</span> Herramienta Nuevo Plan de Estudios</a></li>
+                <li class="has-children">
+                    <a href="#"><span class="nav-num">4.</span> Revisión de malla curricular <span class="nav-arrow">›</span></a>
+                    <ul>
+                        <li><a href="malla/resumen.html">Resumen</a></li>
+                    </ul>
+                </li>
+                <li class="has-children">
+                    <a href="#"><span class="nav-num">5.</span> Proyectos <span class="nav-arrow">›</span></a>
+                    <ul>
+                        <li><a href="proyectos/index.html">Ver proyectos</a></li>
+                    </ul>
+                </li>
+                <li><a href="procesos.html"><span class="nav-num">6.</span> Procesos administrativos</a></li>
+                <li><a href="reglamentos.html"><span class="nav-num">7.</span> Reglamentos</a></li>
+                <li><a href="grupos.html"><span class="nav-num">8.</span> Grupos estudiantiles</a></li>
+                <li><a href="representacion.html"><span class="nav-num">9.</span> Representación estudiantil</a></li>
+                <li><a href="informes-jd.html"><span class="nav-num">10.</span> Informes de Junta Directiva</a></li>
+                <li><a href="informes-consejo.html"><span class="nav-num">11.</span> Informes de Consejo</a></li>
+                <li class="has-children open">
+                    <a href="#"><span class="nav-num">12.</span> Programas de Curso <span class="nav-arrow">›</span></a>
+                    <ul>
+                        <li><a href="programas/index.html">Programas de Curso</a></li>
+                        <li><a href="programas/2022-2/2022-2.html">II Semestre 2022</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</aside>
+
+<!-- ── MENU BAR ──────────────────────────────────── -->
+<div id="menu-bar">
+    <button id="sidebar-toggle" title="Alternar barra lateral">☰</button>
+    <a class="menu-title" href="index.html">Asociación de Computadores</a>
+</div>
+
+<!-- ── CONTENT ───────────────────────────────────── -->
+<div id="content-wrapper">
+    <div id="content">
+        <h1>Asociación de Ingeniería en Computadores</h1>
+
+        <div class="notice">
+            Bienvenido al sitio oficial de la Asociación Estudiantil de Ingeniería en Computadores.
+            Aquí encontrarás información académica, programas de curso, reglamentos y más recursos
+            para el estudiante.
+        </div>
+
+        <h2>¿Qué somos?</h2>
+        <p>
+            Somos la asociación estudiantil que representa a los estudiantes de la carrera de
+            Ingeniería en Computadores. Nuestro objetivo es fomentar la comunicación entre los
+            estudiantes y las autoridades académicas, además de ofrecer recursos y herramientas
+            útiles para la vida universitaria.
+        </p>
+
+        <h2>Recursos principales</h2>
+        <ul>
+            <li><a href="programas/index.html">Programas de Curso</a> — Programas por semestre organizados por bloques.</li>
+            <li><a href="herramienta-plan.html">Herramienta Nuevo Plan de Estudios</a> — Planifica tu carrera.</li>
+            <li><a href="malla/resumen.html">Revisión de malla curricular</a> — Análisis del plan de estudios.</li>
+            <li><a href="representacion.html">Representación estudiantil</a> — Conoce a tu Junta Directiva.</li>
+        </ul>
+
+        <h2>Contacto</h2>
+        <p>
+            Para comunicarte con la Junta Directiva puedes utilizar los medios de contacto
+            disponibles en las redes sociales de la asociación.
+        </p>
+    </div>
+</div>
+
+<script src="assets/nav.js"></script>
+</body>
+</html>
